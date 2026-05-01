@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\components",
+    "\\src\\app\\pages",
+    "\\src\\app\\pages\\courier",
+    "\\src\\app\\pages\\customer"
+  ],
+  "SelectedNode": "\\src\\app\\pages\\courier\\IdentityVerification.tsx",
+  "PreviewInSolutionExplorer": false
+}
